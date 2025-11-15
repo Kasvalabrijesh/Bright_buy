@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "*.db": "sqlite"
+  },
+  "sqlite.database": "${workspaceFolder}/backend/brightbuy.db"
+}
+

@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "alexcvzz.vscode-sqlite",
+    "qwtel.sqlite-viewer",
+    "mtxr.sqltools",
+    "mtxr.sqltools-driver-sqlite",
+    "weijanchen.database-client"
+  ],
+  "unwantedRecommendations": []
+}
